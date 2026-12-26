@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "margin": 0.5,
+  "line_height": 1.25,
+  "text_ladder": {
+    "title": {"base": 30.0, "min": 16.0},
+    "body": {"base": 18.0, "min": 12.0},
+    "caption": {"base": 12.0, "min": 10.0}
+  },
+  "min_figure_width_in": 1.2,
+  "caption_pattern": "图 {n} | 来源：{source}",
+  "emphasis_color": "accent2",
+  "readability": {
+    "min_body_pt": 12,
+    "min_caption_pt": 10,
+    "max_bullets_per_slide": 6,
+    "max_chars_per_bullet": 90
+  },
+  "consistency": {
+    "title_position": "layout",
+    "body_position": "layout",
+    "footer_text": "deck",
+    "figure_box": "layout-pic-placeholder",
+    "caption_below_gap_in": 0.05,
+    "caption_height_in": 0.3
+  }
+}

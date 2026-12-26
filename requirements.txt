@@ -1,0 +1,6 @@
+# Runtime dependencies: NONE.
+# All Skill scripts run on the Python 3 standard library only (zipfile, xml.etree,
+# struct, subprocess, json, argparse). This is deliberate: the evaluation sandbox
+# has no pip and no python-pptx. Local cross-validation (development only) may use
+# python-pptx and PowerPoint/WPS; that is documented in README.md and is not a
+# runtime requirement.
